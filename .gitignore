@@ -1,0 +1,14 @@
+bin/
+obj/
+.vs/
+.idea/
+.vscode/
+TestResults/
+artifacts/
+publish/
+Overlaid-*-win-x64-portable.zip
+*.user
+*.suo
+*.nupkg
+*.snupkg
+*.log

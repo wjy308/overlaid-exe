@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/Overlaid.Core/Overlaid.Core.csproj" />
+  <Project Path="src/Overlaid.App/Overlaid.App.csproj" />
+  <Project Path="tests/Overlaid.Core.Tests/Overlaid.Core.Tests.csproj" />
+</Solution>
